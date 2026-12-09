@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1061940151214",
+    "project_id": "mobileprogramminghw3",
+    "storage_bucket": "mobileprogramminghw3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1061940151214:android:84cfab6bc20f5a9d967e3f",
+        "android_client_info": {
+          "package_name": "com.company.appname"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcf1BV3ihkcWPN6uDN3zFaVYD5skygte0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
